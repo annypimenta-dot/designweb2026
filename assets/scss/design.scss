@@ -1,0 +1,136 @@
+body {
+    background-color: #080808;
+    color: #ffffff;
+
+    font-family: "Courier New", monospace;
+}
+
+
+
+
+.portfolio {
+    background-color: #080808;
+    color: #ffffff;
+}
+
+
+
+
+.cabecalho {
+    background-color: #1b1b1b;
+
+    border-radius: 0 0 3px 3px;
+}
+
+
+
+.menu a {
+    color: #888888;
+
+    text-decoration: none;
+
+    font-size: 11px;
+}
+
+.menu a:hover {
+    color: #ffffff;
+}
+
+
+
+
+.redes-sociais span {
+    color: #777777;
+
+    font-size: 12px;
+}
+
+
+
+
+.menu-mobile {
+    color: #888888;
+
+    font-size: 12px;
+}
+
+
+
+
+.conteudo h1 {
+    color: #ffffff;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 32px;
+
+    font-weight: 700;
+}
+
+
+
+
+.conteudo h2 {
+    color: #aaaaaa;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 400;
+}
+
+
+
+
+.descricao {
+    color: #999999;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+
+
+.botao {
+    background-color: #315bc5;
+
+    color: #ffffff;
+
+    border: none;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+
+
+.tecnologias > p {
+    color: #cccccc;
+
+    font-size: 13px;
+}
+
+.tecnologia {
+    color: #ffffff;
+
+    border: 1px solid #333333;
+
+    border-radius: 6px;
+
+    background-color: transparent;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
